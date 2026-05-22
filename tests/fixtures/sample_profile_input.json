@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-05-22T10:00:00+08:00",
+  "summary": {
+    "visible_shelf_items": 6,
+    "ebook_count": 5,
+    "album_count": 1,
+    "mp_count": 0,
+    "public_count": 4,
+    "private_count": 2,
+    "finished_count": 2,
+    "unfinished_count": 3,
+    "total_read_hours": 128.5,
+    "read_days": 220,
+    "note_total": 42
+  },
+  "evidence": [
+    {
+      "id": "ev_shelf_private_001",
+      "source": "shelf",
+      "kind": "privacy_pattern",
+      "weight": "medium",
+      "confidence": "medium",
+      "contains_user_text": false,
+      "text": "私密阅读条目 2 个，集中在心理学与亲密关系主题。"
+    },
+    {
+      "id": "ev_note_001",
+      "source": "review",
+      "kind": "user_note",
+      "weight": "high",
+      "confidence": "high",
+      "contains_user_text": true,
+      "text": "我总是在关系里先判断自己是否安全。"
+    }
+  ],
+  "signals": {
+    "themes": [
+      {"name": "亲密", "score": 6, "evidence_ids": ["ev_shelf_private_001", "ev_note_001"]},
+      {"name": "安全感", "score": 5, "evidence_ids": ["ev_note_001"]}
+    ],
+    "intentions": [
+      {"name": "关系理解", "score": 7, "evidence_ids": ["ev_note_001"]},
+      {"name": "自我认知", "score": 5, "evidence_ids": ["ev_shelf_private_001"]}
+    ],
+    "language": {
+      "first_person_count": 1,
+      "negation_count": 1,
+      "metaphor_count": 0,
+      "abstract_word_count": 3
+    }
+  },
+  "books": [
+    {
+      "book_id": "b1",
+      "title": "亲密关系",
+      "author": "Sample Author",
+      "category": "心理",
+      "status": "finished",
+      "secret": true,
+      "note_count": 10
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "书架里的另一个你",
+    "positioning": "基于微信读书数据的娱乐化心理画像与自我反思报告，不是心理测评、诊断或专业咨询意见。"
+  },
+  "safety": {
+    "disclaimer": "本报告仅供娱乐、自我观察和反思，不构成心理诊断或咨询建议。",
+    "risk_notes": ["深层精神分析内容均为象征性解读。"]
+  },
+  "core_profile": {
+    "one_liner": "你像是在用阅读反复校准关系中的安全感。",
+    "core_tension": "渴望亲密，同时保持高度自我保护。",
+    "life_task": "在关系中建立更稳定的自我边界。",
+    "main_intention": "关系理解与自我认知。",
+    "confidence": "medium",
+    "supporting_evidence_ids": ["ev_shelf_private_001", "ev_note_001"]
+  },
+  "sections": {
+    "evidence_map": [
+      {
+        "claim": "亲密关系与安全感是高频主题。",
+        "supporting_evidence_ids": ["ev_note_001"],
+        "counter_evidence_ids": [],
+        "confidence": "high",
+        "risk_level": "strong_observation",
+        "safe_wording": "从笔记原文看，亲密关系与安全感是可直接观察到的主题。"
+      }
+    ],
+    "reading_intention": [
+      {
+        "claim": "阅读被用于理解关系中的自我位置。",
+        "supporting_evidence_ids": ["ev_note_001"],
+        "counter_evidence_ids": [],
+        "confidence": "medium",
+        "risk_level": "moderate_hypothesis",
+        "safe_wording": "这更适合作为一个自我反思入口，而不是确定结论。"
+      }
+    ],
+    "jungian": [
+      {
+        "claim": "可能存在照顾者与孤儿原型的张力。",
+        "supporting_evidence_ids": ["ev_shelf_private_001"],
+        "counter_evidence_ids": [],
+        "confidence": "low",
+        "risk_level": "playful_speculation",
+        "safe_wording": "这是一种荣格式象征解读，可作为娱乐性深读。"
+      }
+    ],
+    "psychodynamic": [],
+    "lacanian": [],
+    "existential": [],
+    "language": [],
+    "counter_evidence": [
+      "这些主题也可能来自阶段性兴趣或平台推荐。"
+    ],
+    "recommendations": [
+      "继续记录读后真实感受，而不是只保存观点。"
+    ]
+  }
+}

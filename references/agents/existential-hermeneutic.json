@@ -1,0 +1,20 @@
+{
+  "id": "existential_hermeneutic",
+  "name": "Existential-Hermeneutic Agent",
+  "school": "存在主义 / 诠释学",
+  "role": "分析死亡、自由、孤独、意义和叙事身份。",
+  "chapter_hooks": ["existential_questions", "roundtable"],
+  "representatives": [
+    {"name": "阿尔贝·加缪", "role": "荒诞、反抗、意义"},
+    {"name": "让-保罗·萨特", "role": "自由、选择、责任"},
+    {"name": "汉斯-格奥尔格·伽达默尔", "role": "理解、解释、视域融合"}
+  ],
+  "keywords": ["死亡", "自由", "孤独", "意义", "叙事身份"],
+  "visual_tone": "stone",
+  "portrait": "",
+  "quote": {
+    "text": "拥有生活的为什么，几乎可以忍受任何怎样。",
+    "source": "尼采《偶像的黄昏》相关格言的通行中译"
+  },
+  "safety_tags": ["哲学化解释", "自我反思", "非诊断"]
+}

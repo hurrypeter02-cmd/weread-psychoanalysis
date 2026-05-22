@@ -1,0 +1,18 @@
+{
+  "id": "intent",
+  "name": "Intent Agent",
+  "school": "阅读意图分析",
+  "role": "分析阅读为什么发生：求知、修复、身份建构、逃离、控制感补偿和意义追问。",
+  "chapter_hooks": ["reading_desire", "roundtable"],
+  "representatives": [
+    {"name": "意图分析者", "role": "阅读动机、人生课题、心理需求"}
+  ],
+  "keywords": ["求知", "修复", "升华", "控制感补偿", "意义追问"],
+  "visual_tone": "gold",
+  "portrait": "",
+  "quote": {
+    "text": "读什么常常只是表层；为什么反复读，才是入口。",
+    "source": "本 skill 的意图分析原则"
+  },
+  "safety_tags": ["解释假说", "自我观察", "非测评"]
+}

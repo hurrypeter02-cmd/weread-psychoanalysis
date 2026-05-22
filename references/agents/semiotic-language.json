@@ -1,0 +1,19 @@
+{
+  "id": "semiotic_language",
+  "name": "Language / Semiotic Agent",
+  "school": "语言学 / 符号学",
+  "role": "分析笔记语言、情绪、自我参照、否定、比喻和抽象度。",
+  "chapter_hooks": ["language_fingerprint", "roundtable"],
+  "representatives": [
+    {"name": "费尔迪南·德·索绪尔", "role": "语言结构、能指与所指"},
+    {"name": "罗兰·巴特", "role": "文本、符号、神话"}
+  ],
+  "keywords": ["第一人称", "否定词", "比喻", "抽象词", "叙事身份"],
+  "visual_tone": "slate",
+  "portrait": "",
+  "quote": {
+    "text": "语言不是透明容器，它也会塑造我们能看见的自己。",
+    "source": "对语言学和符号学视角的通俗化概括，非原文直引"
+  },
+  "safety_tags": ["语言表层统计", "辅助解释", "非人格定论"]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "arbiter",
+  "name": "Arbiter Agent",
+  "school": "仲裁整合",
+  "role": "合并冲突、降权弱证据、输出最终故事线和误判风险。",
+  "chapter_hooks": ["misread_risks", "roundtable"],
+  "representatives": [
+    {"name": "仲裁者", "role": "整合、降权、反证"}
+  ],
+  "keywords": ["冲突整合", "反证", "置信度", "误判风险"],
+  "visual_tone": "charcoal",
+  "portrait": "",
+  "quote": {
+    "text": "一个好解释，必须允许自己被证据限制。",
+    "source": "本 skill 的仲裁原则"
+  },
+  "safety_tags": ["降权弱证据", "并列冲突", "安全表达"]
+}

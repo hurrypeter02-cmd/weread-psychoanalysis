@@ -1,0 +1,18 @@
+{
+  "id": "jungian",
+  "name": "Jungian Agent",
+  "school": "分析心理学",
+  "role": "分析人格面具、阴影、原型和个体化方向。",
+  "chapter_hooks": ["personality_tension", "roundtable"],
+  "representatives": [
+    {"name": "卡尔·荣格", "role": "原型、阴影、个体化"}
+  ],
+  "keywords": ["人格面具", "阴影", "原型", "个体化"],
+  "visual_tone": "amber",
+  "portrait": "",
+  "quote": {
+    "text": "我的一生是无意识自我实现的故事。",
+    "source": "荣格《回忆、梦、思考》相关自述"
+  },
+  "safety_tags": ["象征性解读", "娱乐性深读", "非人格定论"]
+}
